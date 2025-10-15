@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pfeile auf der Weltkarte zeichnen</title>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha512-sA+4psrKJ08PU0YluyqSgPpjSPdZRhqUWLWyd4InENcy+XUG6uHgnIY7qDpiRnbV0cwweAV2XpKpgl2E2r3r0w=="
+      crossorigin=""
+    />
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Geschwungene Pfeile auf einer Weltkarte zeichnen</h1>
+      <p>
+        Setze oder verschiebe die Punkte auf der Karte, um Start, Krümmung und
+        Spitze des Pfeils zu bestimmen. Über die Regler lässt sich die Form von
+        Schaft und Spitze beliebig anpassen. Die Anwendung läuft komplett im
+        Browser und eignet sich dadurch für GitHub&nbsp;Pages.
+      </p>
+    </header>
+    <main>
+      <section id="map-section">
+        <div id="map" role="application" aria-label="Interaktive Weltkarte"></div>
+      </section>
+      <aside id="controls" aria-label="Pfeil-Einstellungen">
+        <h2>Pfeil anpassen</h2>
+        <div class="control-group">
+          <label for="shaftWidth">
+            Schaftbreite
+            <span class="value" id="shaftWidthValue"></span>
+          </label>
+          <input
+            type="range"
+            id="shaftWidth"
+            min="4"
+            max="80"
+            step="1"
+            value="20"
+          />
+        </div>
+        <div class="control-group">
+          <label for="headWidth">
+            Spitzenbreite
+            <span class="value" id="headWidthValue"></span>
+          </label>
+          <input
+            type="range"
+            id="headWidth"
+            min="20"
+            max="160"
+            step="1"
+            value="60"
+          />
+        </div>
+        <div class="control-group">
+          <label for="headLength">
+            Spitzenlänge (relativ)
+            <span class="value" id="headLengthValue"></span>
+          </label>
+          <input
+            type="range"
+            id="headLength"
+            min="0.05"
+            max="0.5"
+            step="0.01"
+            value="0.2"
+          />
+        </div>
+        <div class="control-group">
+          <label for="samples">
+            Krümmungsauflösung
+            <span class="value" id="samplesValue"></span>
+          </label>
+          <input
+            type="range"
+            id="samples"
+            min="12"
+            max="120"
+            step="1"
+            value="48"
+          />
+        </div>
+        <div class="button-row">
+          <button id="resetButton" type="button">Punkte zurücksetzen</button>
+          <button id="centerControlButton" type="button">
+            Krümmung mittig setzen
+          </button>
+        </div>
+      </aside>
+    </main>
+    <footer>
+      <p>
+        Datenquelle: <a href="https://www.openstreetmap.org/">OpenStreetMap</a>
+        Mitwirkende — Kacheln via
+        <a href="https://www.openstreetmap.org/copyright">OSM</a>.
+      </p>
+    </footer>
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha512-sA+e2H1Xy58uKZBwbNG0Ax7AnCM1j7rwhhtjfiPgk41IrTnfjp+1rssZCvobqtEtFPd0PfrxGXaA0w8pHmS8sg=="
+      crossorigin=""
+    ></script>
+    <script src="assets/app.js"></script>
+  </body>
+</html>

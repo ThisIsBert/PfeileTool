@@ -1,1 +1,19 @@
-Hier entsteht ein Tool, um Pfeile auf eine Landkarte zu zeichnen
+# PfeileTool
+
+Dieses kleine Werkzeug ermöglicht es, im Browser geschwungene Pfeile auf einer Weltkarte zu zeichnen. Die Anwendung ist komplett statisch aufgebaut und kann daher problemlos über GitHub Pages betrieben werden.
+
+## Funktionen
+
+- Anzeige einer OpenStreetMap-Karte via Leaflet
+- Drei frei verschiebbare Punkte (Start, Krümmung, Spitze) zur Definition des Pfeilverlaufs
+- Anpassbare Pfeilgeometrie mit Reglern für Schaftbreite, Spitzenbreite, relative Spitzenlänge und Kurvenauflösung
+- Visualisierung des Pfeils als gefülltes Polygon plus optionale Mittellinie zur Kontrolle der Kurve
+- Buttons zum Zurücksetzen der Ausgangspositionen und zum schnellen Platzieren des Kontrollpunkts zwischen Start und Ziel
+
+## Nutzung auf GitHub Pages
+
+1. Repository nach GitHub pushen.
+2. In den Repository-Einstellungen GitHub Pages aktivieren und den Branch `main` bzw. den gewünschten Branch mit dem Wurzelverzeichnis (`/`) veröffentlichen.
+3. Nach der Aktivierung ist die Anwendung unter der angegebenen GitHub-Pages-URL erreichbar.
+
+Alternativ lässt sich das Tool lokal testen, indem ein einfacher Webserver gestartet wird, z.&nbsp;B. mit `python -m http.server` im Repository-Verzeichnis. Anschließend kann `http://localhost:8000` im Browser geöffnet werden.
